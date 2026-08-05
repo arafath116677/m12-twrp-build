@@ -2,14 +2,9 @@
 # Copyright (C) 2026 The TeamWin Recovery Project
 #
 
-# Inherit from base AOSP configuration
-$(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 
-# Inherit TWRP common configuration
-$(call inherit-product, vendor/twrp/config/common.mk)
-
-# Inherit device configuration
 $(call inherit-product, device/samsung/m12/device.mk)
 
 PRODUCT_NAME := twrp_m12
