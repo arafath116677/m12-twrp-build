@@ -16,6 +16,9 @@
 
 DEVICE_PATH := device/samsung/m12
 
+# Allow missing dependencies for minimal manifest recovery builds
+ALLOW_MISSING_DEPENDENCIES := true
+
 # Architecture Specs (ARM64)
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-a
