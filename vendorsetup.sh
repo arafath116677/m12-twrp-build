@@ -1,4 +1,6 @@
 #
 # Copyright (C) 2026 The TeamWin Recovery Project
 #
-# Note: COMMON_LUNCH_CHOICES in AndroidProducts.mk registers lunch combos.
+
+add_lunch_combo omni_m12-userdebug
+add_lunch_combo twrp_m12-userdebug
